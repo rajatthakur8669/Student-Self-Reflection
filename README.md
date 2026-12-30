@@ -1,25 +1,19 @@
 # Student Self Reflection
 
-**In development** · This repository contains the project design and roadmap. Application code will follow.
+**Completed** · This repository contains project documentation. The application source code is unpublished.
 
-## A student’s progress over time
+Student Self Reflection gives students one course timeline for reviewing attendance, their own reflections and feedback from an instructor.
 
-A student wants to see how attendance, weekly reflections and instructor feedback relate to one another. This backend design brings those records into a single timeline for a course.
+## How it works
 
-## Proposed design
+- The REST API connects a student’s course enrolment to attendance records and reflection entries.
+- Role-based access limits students to their own records and lets assigned instructors respond.
+- Students can revisit an entry alongside the feedback it received and compare it with later reflections.
 
-A course enrolment connects a student to attendance records and reflections. An instructor can respond to a reflection, and the student can revisit that feedback with the original entry.
+## Example
 
-**Planned stack** — Java, Spring Boot, Spring Data JPA, Hibernate and MySQL.
+Two students in the same course submit weekly reflections. Their instructor can respond to each of them. Each student sees their own entry and the instructor’s reply in their course timeline.
 
-## Roadmap
+**Technology** — Java, Spring Boot, Hibernate, MySQL and REST APIs.
 
-- [ ] Define student, instructor, course and enrolment records.
-- [ ] Add endpoints for attendance, reflections and dated feedback.
-- [ ] Test access rules for students and instructors using fictional classroom data.
-
-## Acceptance test
-
-Enrol two students in the same course. Check that each sees only their own reflection and that an assigned instructor can respond to both.
-
-[Rajat Thakur · Portfolio](https://rajatthakur8669.github.io/)
+[View the project on Rajat Thakur’s portfolio](https://rajatthakur8669.github.io/#student-reflection)
